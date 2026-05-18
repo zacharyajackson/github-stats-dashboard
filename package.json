@@ -1,0 +1,39 @@
+{
+  "name": "github-stats-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-hosted Next.js dashboard for GitHub activity: commits, languages, contributors, and an NLPM budget model.",
+  "license": "MIT",
+  "author": "Zachary Jackson <zachary@averything.ai>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zacharyajackson/github-stats-dashboard"
+  },
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@types/moment": "^2.11.29",
+    "axios": "^1.10.0",
+    "lucide-react": "^0.525.0",
+    "moment": "^2.30.1",
+    "next": "15.3.5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^3.0.2"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.3.5",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
